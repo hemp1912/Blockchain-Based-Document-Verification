@@ -44,11 +44,8 @@ This system solves these problems by using **blockchain** to create a **decentra
 ## **Technology Stack**
 | Layer | Technology |
 |-------|------------|
-| Backend | Spring Boot (Java) |
-| Frontend | JSP / Thymeleaf |
-| Database | MySQL |
-| Blockchain | Hyperledger / Ethereum |
-| Version Control | Git & GitHub |
+| Backend | JAVA |
+| Frontend | SWING |
 
 ---
 
